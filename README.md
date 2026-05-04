@@ -48,7 +48,7 @@ Bu repo Azərbaycan dili üçün ASR pipeline qurur: baza inferens, WER/CER qiym
 - **Hissə B:** `part_b\part_b_finetuning.ipynb`
 
 Notebook‑ları Jupyter/VS Code ilə açıb hüceyrələri ardıcıllıqla işə salın.
-Yaradılan nəticələr `results\` qovluğuna yazılır; yekun analiz üçün `report.pdf`‑ə baxın.
+Yaradılan nəticələr `results\` qovluğuna yazılır; yekun analitik hesabat `report.pdf`‑dır.
 
 ## Qeydlər
 - `results\` qovluğu yeni ölçmələrə görə yenilənə bilər.
