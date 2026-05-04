@@ -1,0 +1,31 @@
+# Core ASR
+openai-whisper
+torch
+torchaudio
+torchvision
+
+# Dataset
+datasets
+huggingface_hub
+soundfile
+librosa
+
+# Fine-tuning
+transformers
+accelerate
+evaluate
+jiwer
+
+# Data processing
+numpy
+pandas
+scipy
+
+# Visualization
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+audioread
+ffmpeg-python
