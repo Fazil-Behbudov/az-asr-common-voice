@@ -36,7 +36,7 @@ Bu repo Azərbaycan dili üçün ASR pipeline qurur: baza inferens, WER/CER qiym
    python -m venv venv
    .\venv\Scripts\activate
    ```
-2. Asılılıqları qurun:
+2. Lazımi kitabxanaları requirements.txt vasitəsilə yükləyin:
    ```
    pip install -r requirements.txt
    ```
