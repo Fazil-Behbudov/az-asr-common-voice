@@ -9,7 +9,7 @@ Bu repo Azərbaycan dili üçün ASR pipeline qurur: baza inferens, WER/CER qiym
 - `report.pdf` — Hissə C analitik hesabatı
 - `cv-corpus-25.0-2026-03-09\` — Common Voice dataseti (AZ alt qovluğu daxil)
 
-## Mühit tələbləri
+## Environment tələbləri
 - Python **3.10+**
 - **FFmpeg** (audio faylların oxunması üçün, sistem PATH‑da olmalıdır)
 - Fine‑tuning üçün **GPU (CUDA)** tövsiyə olunur; CPU‑da proses xeyli uzun çəkə bilər
@@ -47,7 +47,7 @@ Bu repo Azərbaycan dili üçün ASR pipeline qurur: baza inferens, WER/CER qiym
 - **Hissə A:** `part_a\part_a_inference.ipynb`
 - **Hissə B:** `part_b\part_b_finetuning.ipynb`
 
-Notebook‑ları Jupyter/VS Code ilə açıb hüceyrələri ardıcıllıqla işə salın.
+Notebook‑ları Jupyter/VS Code ilə açıb celləri ardıcıllıqla run edə bilərsiniz.
 Yaradılan nəticələr `results\` qovluğuna yazılır; yekun analitik hesabat `report.pdf`‑dır.
 
 ## Qeydlər
